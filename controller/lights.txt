@@ -1,0 +1,23 @@
+void setup() {
+  Serial.begin(9600);
+  pinMode(LED_BUILTIN, OUTPUT);  // Onboard LED
+}
+
+void loop() {
+  if (Serial.available() > 0) {
+    char cmd = Serial.read();  // Read one character
+
+    if (cmd == 'w') {
+      digitalWrite(LED_BUILTIN, HIGH);
+      Serial.println("LED ON");
+    } 
+    else if (cmd == 's') {
+      digitalWrite(LED_BUILTIN, LOW);
+      Serial.println("LED OFF");
+    } 
+    else {
+      Serial.print("Unknown command: ");
+      Serial.println(cmd);
+    }
+  }
+}
