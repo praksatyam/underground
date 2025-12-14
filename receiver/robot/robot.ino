@@ -5,7 +5,7 @@
 #include <RF24.h>
 #include <Servo.h>
 
-RF24 radio(9, 10);
+RF24 radio(7, 8);
 Servo myServo;
 
 // Motor 1 pins
