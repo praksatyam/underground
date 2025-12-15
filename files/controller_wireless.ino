@@ -10,7 +10,8 @@
 
 // nRF24L01 setup
 RF24 radio(9, 10);  // CE, CSN pins
-const byte addresses[][6] = {"CNTRL", "ROBOT"};
+const byte addresses[][6] = {"02001", "02002"};
+
 
 // Data structure to receive encoder feedback
 struct EncoderData {

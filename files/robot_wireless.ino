@@ -9,15 +9,23 @@
 #include <RF24.h>
 
 // nRF24L01 setup
-RF24 radio(7, 8);  // CE, CSN pins
-const byte addresses[][6] = {"ROBOT", "CNTRL"};
+RF24 radio(9, 10);  // CE, CSN pins
+const byte addresses[][6] = {"02001", "02002"};
 
 // Front Left Motor
-const int front_left_pos = 30;
-const int front_left_neg = 31;
-const int front_left_pwm = 9;
+// const int front_left_pos = 30;
+// const int front_left_neg = 31;
+// const int front_left_pwm = 9;
+// const int front_left_sig_a = 2;
+// const int front_left_sig_b = 3;
+
+// TEST:
+const int front_left_pos = 7;
+const int front_left_neg = 4;
+const int front_left_pwm = 6;
 const int front_left_sig_a = 2;
 const int front_left_sig_b = 3;
+
 
 // Front Right Motor
 const int front_right_pos = 32;
